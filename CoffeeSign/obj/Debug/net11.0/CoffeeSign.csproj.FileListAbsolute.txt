@@ -1,0 +1,16 @@
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.exe
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.deps.json
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.runtimeconfig.json
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.runtimeconfig.dev.json
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.dll
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\bin\Debug\net11.0\CoffeeSign.pdb
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.AssemblyInfoInputs.cache
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.AssemblyInfo.cs
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.csproj.CoreCompileInputs.cache
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.dll
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\refint\CoffeeSign.dll
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.pdb
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.genruntimeconfig.cache
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\ref\CoffeeSign.dll
+C:\Users\Admin PC\RiderProjects\CoffeeSign\CoffeeSign\obj\Debug\net11.0\CoffeeSign.csproj.Up2Date
